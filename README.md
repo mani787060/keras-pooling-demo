@@ -54,7 +54,7 @@ from tensorflow.keras.datasets import mnist
 
 ---
 
-## 🧠 What is Pooling?
+## What is Pooling?
 
 Pooling is a **downsampling operation** used in CNNs.
 
@@ -76,7 +76,7 @@ This reduces the spatial dimensions while retaining important information.
 
 ---
 
-## 🔹 Types of Pooling
+## Types of Pooling
 
 ### 1. Max Pooling
 
@@ -130,7 +130,7 @@ AveragePooling2D(pool_size=(2, 2))
 
 ---
 
-## 🔍 Why Do We Use Pooling?
+## Why Do We Use Pooling?
 
 Pooling can help CNNs by:
 
@@ -143,7 +143,7 @@ Pooling can help CNNs by:
 
 ---
 
-## 🏗️ Project Workflow
+## Project Workflow
 
 ```text
 MNIST Dataset
@@ -167,7 +167,7 @@ Analyze the Effect
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 * **Python**
 * **TensorFlow**
@@ -179,7 +179,7 @@ Analyze the Effect
 
 ---
 
-## 🔑 Key Concepts Covered
+## Key Concepts Covered
 
 ### Convolution
 
@@ -211,7 +211,7 @@ means a `2 × 2` window is used.
 
 ---
 
-## 📐 Pooling and Spatial Dimensions
+## Pooling and Spatial Dimensions
 
 Suppose a feature map has dimensions:
 
@@ -237,7 +237,7 @@ The exact output dimensions depend on parameters such as:
 
 ---
 
-## ⚖️ Max Pooling vs Average Pooling
+## Max Pooling vs Average Pooling
 
 | Feature                        | Max Pooling                 | Average Pooling                |
 | ------------------------------ | --------------------------- | ------------------------------ |
@@ -249,7 +249,7 @@ The exact output dimensions depend on parameters such as:
 
 ---
 
-## 💻 Keras Implementation
+## Keras Implementation
 
 Keras provides convenient layers for pooling:
 
@@ -289,7 +289,7 @@ Output
 
 ---
 
-## 💡 Important Insight
+## Important Insight
 
 Pooling does **not learn weights like a convolution layer**.
 
@@ -311,7 +311,7 @@ Keep Important Information
 
 ---
 
-## 🧪 Practical Learning
+## Practical Learning
 
 This notebook helps demonstrate how pooling changes feature maps and why it is commonly used in CNN architectures.
 
@@ -327,7 +327,7 @@ By experimenting with pooling operations, you can develop an intuitive understan
 
 ---
 
-## 🚀 Possible Improvements
+## Possible Improvements
 
 This project can be extended by:
 
@@ -343,7 +343,7 @@ This project can be extended by:
 
 ---
 
-## 📚 Key Takeaway
+## Key Takeaway
 
 Pooling is an important CNN operation that helps **reduce the spatial dimensions of feature maps while retaining useful information**.
 
@@ -355,6 +355,6 @@ Understanding pooling is essential for understanding how CNNs efficiently proces
 
 ---
 
-## 👨‍💻 Project Purpose
+## Project Purpose
 
 This project is part of my hands-on **Deep Learning and Computer Vision learning journey**, where I implement important neural-network concepts practically to strengthen my understanding of CNN architectures.
